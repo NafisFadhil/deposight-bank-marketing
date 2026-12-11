@@ -1,0 +1,16 @@
+# Virtual environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+
+# Streamlit secrets (jangan pernah commit API key)
+.streamlit/secrets.toml

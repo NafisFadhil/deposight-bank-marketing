@@ -1,0 +1,510 @@
+{
+  "audit": {
+    "total_rows": 45211,
+    "total_cols": 17,
+    "yes_count": 5289,
+    "no_count": 39922,
+    "yes_pct": 11.7,
+    "no_pct": 88.3,
+    "imbalance_ratio": 7.55,
+    "missing_nan_total": 0,
+    "unknown_stats": [
+      {
+        "kolom": "job",
+        "jumlah_unknown": 288,
+        "persentase": 0.64
+      },
+      {
+        "kolom": "education",
+        "jumlah_unknown": 1857,
+        "persentase": 4.11
+      },
+      {
+        "kolom": "contact",
+        "jumlah_unknown": 13020,
+        "persentase": 28.8
+      },
+      {
+        "kolom": "poutcome",
+        "jumlah_unknown": 36959,
+        "persentase": 81.75
+      }
+    ],
+    "full_duplicates": 0,
+    "no_duration_duplicates": 16,
+    "pdays_neg1_count": 36954,
+    "previous_zero_count": 36954,
+    "pdays_prev_mismatch": 0,
+    "negative_balance_count": 3766
+  },
+  "numeric_summary": [
+    {
+      "atribut": "age",
+      "mean_all": 40.94,
+      "median_all": 39.0,
+      "min": 18.0,
+      "max": 95.0,
+      "mean_yes": 41.67,
+      "median_yes": 38.0,
+      "mean_no": 40.84,
+      "median_no": 39.0
+    },
+    {
+      "atribut": "balance",
+      "mean_all": 1362.27,
+      "median_all": 448.0,
+      "min": -8019.0,
+      "max": 102127.0,
+      "mean_yes": 1804.27,
+      "median_yes": 733.0,
+      "mean_no": 1303.71,
+      "median_no": 417.0
+    },
+    {
+      "atribut": "duration",
+      "mean_all": 258.16,
+      "median_all": 180.0,
+      "min": 0.0,
+      "max": 4918.0,
+      "mean_yes": 537.29,
+      "median_yes": 426.0,
+      "mean_no": 221.18,
+      "median_no": 164.0
+    },
+    {
+      "atribut": "campaign",
+      "mean_all": 2.76,
+      "median_all": 2.0,
+      "min": 1.0,
+      "max": 63.0,
+      "mean_yes": 2.14,
+      "median_yes": 2.0,
+      "mean_no": 2.85,
+      "median_no": 2.0
+    },
+    {
+      "atribut": "pdays",
+      "mean_all": 40.2,
+      "median_all": -1.0,
+      "min": -1.0,
+      "max": 871.0,
+      "mean_yes": 68.7,
+      "median_yes": -1.0,
+      "mean_no": 36.42,
+      "median_no": -1.0
+    },
+    {
+      "atribut": "previous",
+      "mean_all": 0.58,
+      "median_all": 0.0,
+      "min": 0.0,
+      "max": 275.0,
+      "mean_yes": 1.17,
+      "median_yes": 0.0,
+      "mean_no": 0.5,
+      "median_no": 0.0
+    }
+  ],
+  "crosstabs": {
+    "job": [
+      {
+        "kategori": "student",
+        "no": 669,
+        "yes": 269,
+        "total": 938,
+        "yes_rate": 28.68
+      },
+      {
+        "kategori": "retired",
+        "no": 1748,
+        "yes": 516,
+        "total": 2264,
+        "yes_rate": 22.79
+      },
+      {
+        "kategori": "unemployed",
+        "no": 1101,
+        "yes": 202,
+        "total": 1303,
+        "yes_rate": 15.5
+      },
+      {
+        "kategori": "management",
+        "no": 8157,
+        "yes": 1301,
+        "total": 9458,
+        "yes_rate": 13.76
+      },
+      {
+        "kategori": "admin.",
+        "no": 4540,
+        "yes": 631,
+        "total": 5171,
+        "yes_rate": 12.2
+      },
+      {
+        "kategori": "self-employed",
+        "no": 1392,
+        "yes": 187,
+        "total": 1579,
+        "yes_rate": 11.84
+      },
+      {
+        "kategori": "unknown",
+        "no": 254,
+        "yes": 34,
+        "total": 288,
+        "yes_rate": 11.81
+      },
+      {
+        "kategori": "technician",
+        "no": 6757,
+        "yes": 840,
+        "total": 7597,
+        "yes_rate": 11.06
+      },
+      {
+        "kategori": "services",
+        "no": 3785,
+        "yes": 369,
+        "total": 4154,
+        "yes_rate": 8.88
+      },
+      {
+        "kategori": "housemaid",
+        "no": 1131,
+        "yes": 109,
+        "total": 1240,
+        "yes_rate": 8.79
+      },
+      {
+        "kategori": "entrepreneur",
+        "no": 1364,
+        "yes": 123,
+        "total": 1487,
+        "yes_rate": 8.27
+      },
+      {
+        "kategori": "blue-collar",
+        "no": 9024,
+        "yes": 708,
+        "total": 9732,
+        "yes_rate": 7.27
+      }
+    ],
+    "marital": [
+      {
+        "kategori": "single",
+        "no": 10878,
+        "yes": 1912,
+        "total": 12790,
+        "yes_rate": 14.95
+      },
+      {
+        "kategori": "divorced",
+        "no": 4585,
+        "yes": 622,
+        "total": 5207,
+        "yes_rate": 11.95
+      },
+      {
+        "kategori": "married",
+        "no": 24459,
+        "yes": 2755,
+        "total": 27214,
+        "yes_rate": 10.12
+      }
+    ],
+    "education": [
+      {
+        "kategori": "tertiary",
+        "no": 11305,
+        "yes": 1996,
+        "total": 13301,
+        "yes_rate": 15.01
+      },
+      {
+        "kategori": "unknown",
+        "no": 1605,
+        "yes": 252,
+        "total": 1857,
+        "yes_rate": 13.57
+      },
+      {
+        "kategori": "secondary",
+        "no": 20752,
+        "yes": 2450,
+        "total": 23202,
+        "yes_rate": 10.56
+      },
+      {
+        "kategori": "primary",
+        "no": 6260,
+        "yes": 591,
+        "total": 6851,
+        "yes_rate": 8.63
+      }
+    ],
+    "housing": [
+      {
+        "kategori": "no",
+        "no": 16727,
+        "yes": 3354,
+        "total": 20081,
+        "yes_rate": 16.7
+      },
+      {
+        "kategori": "yes",
+        "no": 23195,
+        "yes": 1935,
+        "total": 25130,
+        "yes_rate": 7.7
+      }
+    ],
+    "loan": [
+      {
+        "kategori": "no",
+        "no": 33162,
+        "yes": 4805,
+        "total": 37967,
+        "yes_rate": 12.66
+      },
+      {
+        "kategori": "yes",
+        "no": 6760,
+        "yes": 484,
+        "total": 7244,
+        "yes_rate": 6.68
+      }
+    ],
+    "default": [
+      {
+        "kategori": "no",
+        "no": 39159,
+        "yes": 5237,
+        "total": 44396,
+        "yes_rate": 11.8
+      },
+      {
+        "kategori": "yes",
+        "no": 763,
+        "yes": 52,
+        "total": 815,
+        "yes_rate": 6.38
+      }
+    ],
+    "contact": [
+      {
+        "kategori": "cellular",
+        "no": 24916,
+        "yes": 4369,
+        "total": 29285,
+        "yes_rate": 14.92
+      },
+      {
+        "kategori": "telephone",
+        "no": 2516,
+        "yes": 390,
+        "total": 2906,
+        "yes_rate": 13.42
+      },
+      {
+        "kategori": "unknown",
+        "no": 12490,
+        "yes": 530,
+        "total": 13020,
+        "yes_rate": 4.07
+      }
+    ],
+    "month": [
+      {
+        "kategori": "jan",
+        "no": 1261,
+        "yes": 142,
+        "total": 1403,
+        "yes_rate": 10.12
+      },
+      {
+        "kategori": "feb",
+        "no": 2208,
+        "yes": 441,
+        "total": 2649,
+        "yes_rate": 16.65
+      },
+      {
+        "kategori": "mar",
+        "no": 229,
+        "yes": 248,
+        "total": 477,
+        "yes_rate": 51.99
+      },
+      {
+        "kategori": "apr",
+        "no": 2355,
+        "yes": 577,
+        "total": 2932,
+        "yes_rate": 19.68
+      },
+      {
+        "kategori": "may",
+        "no": 12841,
+        "yes": 925,
+        "total": 13766,
+        "yes_rate": 6.72
+      },
+      {
+        "kategori": "jun",
+        "no": 4795,
+        "yes": 546,
+        "total": 5341,
+        "yes_rate": 10.22
+      },
+      {
+        "kategori": "jul",
+        "no": 6268,
+        "yes": 627,
+        "total": 6895,
+        "yes_rate": 9.09
+      },
+      {
+        "kategori": "aug",
+        "no": 5559,
+        "yes": 688,
+        "total": 6247,
+        "yes_rate": 11.01
+      },
+      {
+        "kategori": "sep",
+        "no": 310,
+        "yes": 269,
+        "total": 579,
+        "yes_rate": 46.46
+      },
+      {
+        "kategori": "oct",
+        "no": 415,
+        "yes": 323,
+        "total": 738,
+        "yes_rate": 43.77
+      },
+      {
+        "kategori": "nov",
+        "no": 3567,
+        "yes": 403,
+        "total": 3970,
+        "yes_rate": 10.15
+      },
+      {
+        "kategori": "dec",
+        "no": 114,
+        "yes": 100,
+        "total": 214,
+        "yes_rate": 46.73
+      }
+    ],
+    "poutcome": [
+      {
+        "kategori": "success",
+        "no": 533,
+        "yes": 978,
+        "total": 1511,
+        "yes_rate": 64.73
+      },
+      {
+        "kategori": "other",
+        "no": 1533,
+        "yes": 307,
+        "total": 1840,
+        "yes_rate": 16.68
+      },
+      {
+        "kategori": "failure",
+        "no": 4283,
+        "yes": 618,
+        "total": 4901,
+        "yes_rate": 12.61
+      },
+      {
+        "kategori": "unknown",
+        "no": 33573,
+        "yes": 3386,
+        "total": 36959,
+        "yes_rate": 9.16
+      }
+    ],
+    "age_group": [
+      {
+        "kategori": "18-25",
+        "no": 1016,
+        "yes": 320,
+        "total": 1336,
+        "yes_rate": 23.95
+      },
+      {
+        "kategori": "26-35",
+        "no": 13702,
+        "yes": 1869,
+        "total": 15571,
+        "yes_rate": 12.0
+      },
+      {
+        "kategori": "36-45",
+        "no": 12555,
+        "yes": 1301,
+        "total": 13856,
+        "yes_rate": 9.39
+      },
+      {
+        "kategori": "46-55",
+        "no": 8655,
+        "yes": 893,
+        "total": 9548,
+        "yes_rate": 9.35
+      },
+      {
+        "kategori": "56-65",
+        "no": 3563,
+        "yes": 586,
+        "total": 4149,
+        "yes_rate": 14.12
+      },
+      {
+        "kategori": "65+",
+        "no": 431,
+        "yes": 320,
+        "total": 751,
+        "yes_rate": 42.61
+      }
+    ],
+    "balance_group": [
+      {
+        "kategori": "Negatif (<\u20ac0)",
+        "no": 6778,
+        "yes": 502,
+        "total": 7280,
+        "yes_rate": 6.9
+      },
+      {
+        "kategori": "Rendah (\u20ac0-500)",
+        "no": 14705,
+        "yes": 1680,
+        "total": 16385,
+        "yes_rate": 10.25
+      },
+      {
+        "kategori": "Menengah (\u20ac501-2000)",
+        "no": 11347,
+        "yes": 1698,
+        "total": 13045,
+        "yes_rate": 13.02
+      },
+      {
+        "kategori": "Tinggi (>\u20ac2000)",
+        "no": 7092,
+        "yes": 1409,
+        "total": 8501,
+        "yes_rate": 16.57
+      }
+    ]
+  }
+}
