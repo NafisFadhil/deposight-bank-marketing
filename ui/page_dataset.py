@@ -101,12 +101,34 @@ def render_dataset(results: dict[str, Any], eda: dict[str, Any]) -> None:
             with h_r:
                 dim_choice = st.selectbox(
                     "Pilih Atribut",
-                    options=["poutcome", "month", "job", "contact", "education", "marital"],
+                    options=[
+                        "poutcome",
+                        "month",
+                        "job",
+                        "housing",
+                        "loan",
+                        "default",
+                        "contact",
+                        "education",
+                        "marital",
+                    ],
                     format_func=lambda k: f"{FEATURE_LABELS_ID.get(k, k)} ({k})",
                     label_visibility="collapsed",
                 )
 
             df_dim = pd.DataFrame(crosstabs[dim_choice])
+            if dim_choice == "housing":
+                df_dim["kategori"] = df_dim["kategori"].replace(
+                    {"no": "no (Tidak Punya KPR)", "yes": "yes (Punya KPR)"}
+                )
+            elif dim_choice == "loan":
+                df_dim["kategori"] = df_dim["kategori"].replace(
+                    {"no": "no (Tanpa Pinjaman)", "yes": "yes (Punya Pinjaman)"}
+                )
+            elif dim_choice == "default":
+                df_dim["kategori"] = df_dim["kategori"].replace(
+                    {"no": "no (Tidak Macet)", "yes": "yes (Kredit Macet)"}
+                )
             fig_dim = px.bar(
                 df_dim,
                 x="kategori",
